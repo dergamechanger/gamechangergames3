@@ -1,3 +1,9 @@
+[build]
+  command = "echo 'No build required'"
+  publish = "."
+
+[build.environment]
+  NPM_CONFIG_IGNORE_SCRIPTS = "true"
 
 [[redirects]]
   from = "/watch/*"
